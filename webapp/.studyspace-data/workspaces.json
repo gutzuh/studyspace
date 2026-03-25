@@ -1,0 +1,171 @@
+{
+  "guest-studyspace": {
+    "groups": [
+      {
+        "id": "group-eda90aec-3bc7-4695-9517-32c17bcdbc9b",
+        "name": "Grupo Principal",
+        "workspaces": [
+          {
+            "id": "workspace-4fa32550-7ada-48f1-8e15-a190e2292fa6",
+            "name": "Workspace Geral",
+            "folders": [
+              {
+                "id": "folder-c8902ad9-155a-4424-8486-5f47c2f322dd",
+                "name": "Notas",
+                "files": [
+                  {
+                    "id": "file-1f7e8e0a-c521-4704-a0cc-e1cc90896225",
+                    "name": "boas-vindas.md",
+                    "content": "# Nova nota\n\nOrganize este arquivo dentro do seu grupo de trabalho.\n",
+                    "createdAt": "2026-03-25T00:35:22.073Z",
+                    "updatedAt": "2026-03-25T00:35:22.073Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "event-b9236a46-5f8b-4d19-a4c2-eb422b54e1a4",
+        "title": "Revisao semanal",
+        "date": "2026-03-26",
+        "time": "19:00",
+        "type": "aula"
+      }
+    ],
+    "selected": {
+      "groupId": "group-eda90aec-3bc7-4695-9517-32c17bcdbc9b",
+      "workspaceId": "workspace-4fa32550-7ada-48f1-8e15-a190e2292fa6",
+      "folderId": "folder-c8902ad9-155a-4424-8486-5f47c2f322dd",
+      "fileId": "file-1f7e8e0a-c521-4704-a0cc-e1cc90896225"
+    },
+    "updatedAt": "2026-03-25T00:57:38.643Z"
+  },
+  "guest-4fdc3409": {
+    "groups": [
+      {
+        "id": "group-d03ed832-ddaa-4993-9e2b-56e2cd585cac",
+        "name": "Grupo Principal",
+        "workspaces": [
+          {
+            "id": "workspace-4c9db1d0-3067-4047-b3ca-efc728336ebb",
+            "name": "Workspace Geral",
+            "folders": [
+              {
+                "id": "folder-de88a48c-bdd9-4780-a387-c60af9a2ca24",
+                "name": "Notas",
+                "files": [
+                  {
+                    "id": "file-71228d55-3a88-4ef8-a96e-7132448d97bb",
+                    "name": "boas-vindas.md",
+                    "content": "# Nova nota\n\nOrganize este arquivo dentro do seu grupo de trabalho.\n\n\n[[Nova Nota]]",
+                    "createdAt": "2026-03-25T00:35:22.396Z",
+                    "updatedAt": "2026-03-25T00:43:45.910Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "group-jxpx2h19",
+        "name": "Grupo 2",
+        "workspaces": [
+          {
+            "id": "workspace-wkefleyo",
+            "name": "Workspace",
+            "folders": [
+              {
+                "id": "folder-urwqyn4z",
+                "name": "Nova Pasta",
+                "files": [
+                  {
+                    "id": "file-u8s82525",
+                    "name": "novo-arquivo.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:43:48.679Z",
+                    "updatedAt": "2026-03-25T00:43:48.679Z"
+                  }
+                ]
+              },
+              {
+                "id": "folder-3l52hcgq",
+                "name": "Pasta 2",
+                "files": [
+                  {
+                    "id": "file-wjr4c7dx",
+                    "name": "novo-arquivo.md",
+                    "content": "## Daily Note 2026-03-25\n\n- Humor:\n- Foco:\n- Meta principal:\n\n### Aprendizados\n- \n\n### Revisao\n- ",
+                    "createdAt": "2026-03-25T00:43:52.663Z",
+                    "updatedAt": "2026-03-25T00:48:55.302Z"
+                  },
+                  {
+                    "id": "file-ukvmlmgk",
+                    "name": "arquivo-2.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:43:56.855Z",
+                    "updatedAt": "2026-03-25T00:43:56.855Z"
+                  },
+                  {
+                    "id": "file-42890nrg",
+                    "name": "arquivo-3.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:43:57.327Z",
+                    "updatedAt": "2026-03-25T00:43:57.327Z"
+                  },
+                  {
+                    "id": "file-wjg1t2bi",
+                    "name": "arquivo-4.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:43:57.695Z",
+                    "updatedAt": "2026-03-25T00:43:57.695Z"
+                  },
+                  {
+                    "id": "file-6hhoforp",
+                    "name": "arquivo-5.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:44:05.270Z",
+                    "updatedAt": "2026-03-25T00:44:05.270Z"
+                  }
+                ]
+              },
+              {
+                "id": "folder-30i6inby",
+                "name": "Pasta 3",
+                "files": [
+                  {
+                    "id": "file-84wq0n13",
+                    "name": "novo-arquivo.md",
+                    "content": "",
+                    "createdAt": "2026-03-25T00:44:10.438Z",
+                    "updatedAt": "2026-03-25T00:44:10.438Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "event-35c7f2c3-b411-48d2-b536-29907a5d4aa5",
+        "title": "Revisao semanal",
+        "date": "2026-03-26",
+        "time": "19:00",
+        "type": "aula"
+      }
+    ],
+    "selected": {
+      "groupId": "group-jxpx2h19",
+      "workspaceId": "workspace-wkefleyo",
+      "folderId": "folder-3l52hcgq",
+      "fileId": "file-wjg1t2bi"
+    },
+    "updatedAt": "2026-03-25T00:57:40.569Z"
+  }
+}
